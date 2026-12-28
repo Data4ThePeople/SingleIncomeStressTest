@@ -1,0 +1,11 @@
+{
+  "title": "Two national figures, ten years apart",
+  "caption": "The official poverty rate and median household income, 2015 and 2025.",
+  "source": "U.S. Census Bureau, Poverty in the United States: 2025 and Income in the United States: 2025",
+  "source_ids": [],
+  "alt": "Pairs of bars for 2015 and 2025. The official poverty rate fell from 13.5% to 10.2%. Median household income in 2025 dollars rose from $74,590 to $87,460. The space for a third pair of bars is empty.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SingleIncomeStressTest/blob/main/DATASETS.md"
+}

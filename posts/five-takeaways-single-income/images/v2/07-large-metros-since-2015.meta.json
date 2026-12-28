@@ -1,0 +1,11 @@
+{
+  "title": "Every large metro we can compare lost ground",
+  "caption": "Median wage as a percent of the local poverty threshold in 30 metro areas with 1,000,000 or more jobs and stable boundaries. Bars show the change in percentage points. Two adults and two children, renting. The $10,000 test: wage less threshold less $10,000.",
+  "source": "BLS Occupational Employment and Wage Statistics; U.S. Census Bureau, SPM thresholds",
+  "source_ids": [],
+  "alt": "Bar chart of the median wage as a percent of the local poverty threshold, 2015 and 2025, in 30 metro areas with 1,000,000 or more jobs and stable boundaries. It fell in all 30: Charlotte from 149% to 119%, Houston from 147% to 117%, San Jose from 164% to 136%. Charlotte, Houston, Phoenix, Atlanta, Dallas and Nashville, in orange, went from clearing the $10,000 test to falling short.",
+  "width": "wide",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SingleIncomeStressTest/blob/main/DATASETS.md"
+}

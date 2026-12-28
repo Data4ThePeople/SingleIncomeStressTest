@@ -1,0 +1,11 @@
+{
+  "title": "San Jose: room at the median, none a step below",
+  "caption": "Annual pay at five points on the pay scale, 2025, San Jose-Sunnyvale-Santa Clara, CA. The second number in each bar is pay less the threshold for two adults and two children who rent. Before taxes.",
+  "source": "BLS Occupational Employment and Wage Statistics; U.S. Census Bureau, SPM thresholds",
+  "source_ids": [],
+  "alt": "Bar chart of annual pay in the San Jose metro area in 2025 against the local poverty threshold of $61,763: $41,590 at the 10th percentile and $49,800 at the 25th, both below the threshold, and $84,050 at the median, $166,940 at the 75th and $224,240 at the 90th, all above it. The 25th percentile is $11,963 short. The median clears it by $22,287.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SingleIncomeStressTest/blob/main/DATASETS.md"
+}

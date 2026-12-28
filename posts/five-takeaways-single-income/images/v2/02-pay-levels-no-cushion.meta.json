@@ -1,0 +1,11 @@
+{
+  "title": "Below the median, there is no cushion to speak of",
+  "caption": "Share of U.S. jobs in areas where pay at each level is below the local poverty threshold for two adults and two children, with nothing set aside, 2025. Renters. Before taxes.",
+  "source": "BLS Occupational Employment and Wage Statistics; U.S. Census Bureau, SPM thresholds",
+  "source_ids": [],
+  "alt": "Bar chart of the share of U.S. jobs in areas where pay is below the local poverty threshold for two adults and two children, with nothing set aside, 2025: 100% at the 10th percentile (521 of 521 areas), 91.7% at the 25th (418 areas), 0.6% at the median (5 areas), and 0% at the 75th and 90th.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SingleIncomeStressTest/blob/main/DATASETS.md"
+}

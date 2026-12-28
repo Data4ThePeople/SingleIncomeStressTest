@@ -1,0 +1,11 @@
+{
+  "title": "The poverty threshold rose faster than pay",
+  "caption": "Change since 2015 in the national poverty threshold (two adults and two children, renters) and in the median wage of the typical area (290 areas with unchanged boundaries). Not adjusted for inflation.",
+  "source": "BLS Occupational Employment and Wage Statistics; U.S. Census Bureau, SPM thresholds",
+  "source_ids": [],
+  "alt": "Line chart of change since 2015. By 2025 the national poverty threshold for two adults and two children who rent, in blue, rose 63.0%, and the median wage in the typical area, in orange, rose 45.8%. The two lines stay close through 2021, then the threshold pulls away in 2022 and 2023.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/SingleIncomeStressTest/blob/main/DATASETS.md"
+}

@@ -1,0 +1,6 @@
+date,value,series
+2025,100.0,10th percentile
+2025,91.7,25th percentile
+2025,0.6,50th (median)
+2025,0.0,75th percentile
+2025,0.0,90th percentile

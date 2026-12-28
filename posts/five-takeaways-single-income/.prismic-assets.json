@@ -75,5 +75,61 @@
     "height": 1600,
     "url": "https://images.prismic.io/data4thepeople/dAfGmTIYtDdfcFUs_07-large-metros-since-2015.png?auto=format,compress",
     "stamp": "331187:1791374939"
+  },
+  "images/v2/00c-two-national-figures.png": {
+    "id": "fxNIKujJ8nOfyh1_",
+    "width": 1600,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/fxNIKujJ8nOfyh1__00c-two-national-figures.png?auto=format,compress",
+    "stamp": "72663:1798484870"
+  },
+  "images/v2/06-two-readings.png": {
+    "id": "r7xWDiumq74JJEde",
+    "width": 1600,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/r7xWDiumq74JJEde_06-two-readings.png?auto=format,compress",
+    "stamp": "100299:1798484870"
+  },
+  "images/v2/01-cushion-curve.png": {
+    "id": "49DgcLbGftVvD0qN",
+    "width": 1600,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/49DgcLbGftVvD0qN_01-cushion-curve.png?auto=format,compress",
+    "stamp": "108863:1798484870"
+  },
+  "images/v2/02-pay-levels-no-cushion.png": {
+    "id": "cGVFz9NEEZCKL3he",
+    "width": 1600,
+    "height": 740,
+    "url": "https://images.prismic.io/data4thepeople/cGVFz9NEEZCKL3he_02-pay-levels-no-cushion.png?auto=format,compress",
+    "stamp": "91791:1798484870"
+  },
+  "images/v2/03-san-jose-pay-scale.png": {
+    "id": "xPlBuvuN_v2yk72j",
+    "width": 1600,
+    "height": 1160,
+    "url": "https://images.prismic.io/data4thepeople/xPlBuvuN_v2yk72j_03-san-jose-pay-scale.png?auto=format,compress",
+    "stamp": "93779:1798484870"
+  },
+  "images/v2/04-largest-metros-2025.png": {
+    "id": "_Z5dKsJ_vY4ZIx9E",
+    "width": 1600,
+    "height": 2454,
+    "url": "https://images.prismic.io/data4thepeople/_Z5dKsJ_vY4ZIx9E_04-largest-metros-2025.png?auto=format,compress",
+    "stamp": "380931:1798484870"
+  },
+  "images/v2/05-threshold-vs-pay.png": {
+    "id": "Lyiu24-6Zpunr4vF",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/Lyiu24-6Zpunr4vF_05-threshold-vs-pay.png?auto=format,compress",
+    "stamp": "96680:1798484870"
+  },
+  "images/v2/07-large-metros-since-2015.png": {
+    "id": "2SUXefO5a3Ngcs4u",
+    "width": 1600,
+    "height": 2130,
+    "url": "https://images.prismic.io/data4thepeople/2SUXefO5a3Ngcs4u_07-large-metros-since-2015.png?auto=format,compress",
+    "stamp": "403851:1798484871"
   }
 }
