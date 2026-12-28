@@ -136,3 +136,4 @@ None.
   posts/five-takeaways-single-income/social/) and an X thread of five, in
   SOCIAL.md. Waiting for Eric's review.
 - 2026-12-28 Redesign: five-takeaways-single-income moved to the new site design (9 pictures, titles, captions and alt text). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.
+- 2026-12-28 Redesign: stress-test-viz moved to the new site design (new cover, 1 approved text edit). POST.md now follows the live page's wording. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.
