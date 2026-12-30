@@ -185,19 +185,27 @@
     view.k = k; view.tx = (W - bw * k) / 2 - bb[0] * k; view.ty = (H - bh * k) / 2 - bb[1] * k;
   }
   let homeK = 1, pendingSel = null;
+  let atHome = true;   // false once the reader pans, zooms or jumps to an area
   function home() {
+    atHome = true;
     if (S.st && stateBB[S.st]) fitBox(stateBB[S.st]); else fitBox([minX, minY, maxX, maxY], 0.03);
     if (!S.st) homeK = view.k;
   }
   function resize() {
     const r = wrap.getBoundingClientRect();
-    const first = W === 0;
+    const first = W === 0, oldW = W, oldH = H;
     dpr = Math.min(2, window.devicePixelRatio || 1);
     W = r.width; H = r.height;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     if (first) {
       fitBox([minX, minY, maxX, maxY], 0.03); homeK = view.k; home();
       if (pendingSel) { select(pendingSel, true); pendingSel = null; return; }
+    } else if (W && H) {
+      // The map box changes size when the controls or the legend do (switching to Change, for one).
+      // Fit the map again if it was at home; if not, keep the same spot in the middle.
+      const v = { k: view.k, tx: view.tx + (W - oldW) / 2, ty: view.ty + (H - oldH) / 2 };
+      fitBox([minX, minY, maxX, maxY], 0.03); homeK = view.k;
+      if (atHome) home(); else Object.assign(view, v);
     }
     draw();
   }
@@ -265,11 +273,13 @@
     const k = Math.max(homeK * 0.8, Math.min(homeK * 60, view.k * f));
     const gx = (sx - view.tx) / view.k, gy = (sy - view.ty) / view.k;
     view.k = k; view.tx = sx - gx * k; view.ty = sy - gy * k;
+    atHome = false;
     interact();
   }
   cv.addEventListener("wheel", (e) => { e.preventDefault(); const r = cv.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
   $("zin").onclick = () => zoomAt(1.6, W / 2, H / 2);
   $("zout").onclick = () => zoomAt(1 / 1.6, W / 2, H / 2);
+  $("zhome").onclick = () => { hideTip(); home(); draw(); };
   const ptrs = new Map();
   let drag = null, moved = false, pinch = null;
   cv.addEventListener("pointerdown", (e) => {
@@ -290,7 +300,7 @@
     if (drag) {
       const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
       if (Math.abs(dx) + Math.abs(dy) > 3) { moved = true; cv.classList.add("drag"); }
-      if (moved) { view.tx = drag.tx + dx; view.ty = drag.ty + dy; hideTip(); interact(); return; }
+      if (moved) { view.tx = drag.tx + dx; view.ty = drag.ty + dy; atHome = false; hideTip(); interact(); return; }
     }
     if (e.pointerType === "mouse") hoverAt(e.clientX - r.left, e.clientY - r.top);
   });
@@ -535,6 +545,7 @@
     if (s && zoom) {
       const pad = Math.max(s.bb[2] - s.bb[0], s.bb[3] - s.bb[1]) * 1.5;
       fitBox([s.bb[0] - pad, s.bb[1] - pad, s.bb[2] + pad, s.bb[3] + pad], 0.05, homeK * 40);
+      atHome = false;
     }
     rankings();
     if (s && zoom) draw(); else drawOverlay();

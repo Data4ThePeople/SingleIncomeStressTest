@@ -80,6 +80,8 @@
   .mapwrap canvas.drag{cursor:grabbing}
   .zoom{position:absolute; right:8px; top:8px; display:flex; flex-direction:column; gap:4px}
   .zoom button{width:28px; height:28px; padding:0; font-size:17px; line-height:1}
+  .zoom svg{display:block; margin:0 auto}
+  @media (max-width:1000px){ .zoom{flex-direction:row} }   /* a column would cover New England on a small map */
   .tip{position:absolute; pointer-events:none; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:6px 9px;
        box-shadow:0 6px 18px rgba(0,0,0,.14); font-size:12.5px; max-width:260px; z-index:5}
   .tip b{display:block; font-size:13px; margin-bottom:2px}
@@ -220,7 +222,7 @@
       <div class="mapbox" id="mapbox">
         <canvas id="map" aria-label="Map of single income excess or shortfall by metro and nonmetro area" role="img"></canvas>
         <div class="loading" id="loading">Loading map&hellip;</div>
-        <div class="zoom"><button type="button" class="btn" id="zin" aria-label="Zoom in">+</button><button type="button" class="btn" id="zout" aria-label="Zoom out">&minus;</button></div>
+        <div class="zoom"><button type="button" class="btn" id="zin" aria-label="Zoom in">+</button><button type="button" class="btn" id="zout" aria-label="Zoom out">&minus;</button><button type="button" class="btn" id="zhome" aria-label="Center the map" title="Center the map"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 7.6 8 2.4l6 5.2M3.8 6.6v6.6h3v-3.6h2.4v3.6h3V6.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
         <div class="tip" id="tip" hidden></div>
       </div>
       <div class="legend" id="legend"></div>
