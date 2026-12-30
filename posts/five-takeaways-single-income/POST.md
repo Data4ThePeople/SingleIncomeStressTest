@@ -68,6 +68,8 @@ Note: Unless we say otherwise, the figures are for 2025, a median earner, and tw
 
 ## 1. The result turns on about $10,000
 
+::: spacer 5px
+
 This first chart takes some explaining, so start with one city.
 
 In the Cincinnati metro area, the median job paid $50,170 in 2025. The local poverty threshold for two adults and two children who rent was $38,265. That leaves $11,905. Call that the "safety net": what one paycheck has left over for surprise expenses once the family's most basic costs are covered.
@@ -93,6 +95,8 @@ The line is steepest between $5,000 and $15,000 because that is where most areas
 
 ## 2. Below the median, there is no cushion to speak of
 
+::: spacer 5px
+
 The median is the middle of the pay scale. The chart below runs the same test at five pay levels, with nothing set aside for surprises.
 
 ![Bar chart of the share of U.S. jobs in areas where pay is below the local poverty threshold for two adults and two children, with nothing set aside, 2025: 100% at the 10th percentile (521 of 521 areas), 91.7% at the 25th (418 areas), 0.6% at the median (5 areas), and 0% at the 75th and 90th.](images/v2/02-pay-levels-no-cushion.png)
@@ -115,6 +119,8 @@ San Jose is not alone. Of the 238 areas that pass the $10,000 test at the median
 
 ## 3. The big metros that fall short are all in the South and West
 
+::: spacer 5px
+
 The chart below ranks the 36 metro areas with 1,000,000 or more jobs by the result of the test with $10,000 of surprise expenses.
 
 ![Bar chart of one median paycheck, less the local poverty threshold, less $10,000, in the 36 metro areas with 1,000,000 or more jobs, 2025. 15 fall short, led by Miami ($9,545 short), Orlando, Riverside, Las Vegas and Los Angeles. The most room is in San Jose ($12,287), Seattle and Washington, DC. Midwest and Northeast metros such as Chicago, Detroit, New York and Boston have room.](images/v2/04-largest-metros-2025.png)
@@ -125,6 +131,8 @@ One income falls short of the poverty threshold plus $10,000 in 15 of the 36 are
 ::: spacer
 
 ## 4. The poverty threshold rose faster than pay
+
+::: spacer 5px
 
 The chart below follows the national poverty threshold and the median wage in the typical area since 2015.
 
@@ -150,6 +158,8 @@ This is why we must analyze data. This additional analysis is like switching you
 
 ## 5. Every large metro we can compare lost ground
 
+::: spacer 5px
+
 The chart below shows the same measure, the median wage as a percent of the local poverty threshold, for large metro areas in 2015 and 2025.
 
 ![Bar chart of the median wage as a percent of the local poverty threshold, 2015 and 2025, in 30 metro areas with 1,000,000 or more jobs and stable boundaries. It fell in all 30: Charlotte from 149% to 119%, Houston from 147% to 117%, San Jose from 164% to 136%. Charlotte, Houston, Phoenix, Atlanta, Dallas and Nashville, in orange, went from clearing the $10,000 test to falling short.](images/v2/07-large-metros-since-2015.png)
@@ -164,6 +174,8 @@ The chart covers large metro areas whose boundaries did not change, or changed b
 ::: spacer
 
 ## See it for your city
+
+::: spacer 5px
 
 <iframe src="https://data4thepeople.github.io/SingleIncomeStressTest/?v=20261005b#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="The Single Income Stress Test: interactive map, 2015 to 2025"></iframe>
 
@@ -183,6 +195,8 @@ The chart covers large metro areas whose boundaries did not change, or changed b
 ::: spacer
 
 ## Common questions
+
+::: spacer 5px
 
 ### Can a family live on one income?
 
